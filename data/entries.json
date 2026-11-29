@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-11-29",
+    "pmid": "43105491",
+    "title": "The Comprehensive Impact of Exercise Intervention on the Mental Health of Patients With Depression and Anxiety: A Systematic Review and Meta-Analysis",
+    "study_type": "Meta-analysis",
+    "topic": "General",
+    "journal": "Depression and anxiety",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105491/",
+    "summary": {
+      "en": "A total of 86 studies were included in the quantitative synthesis. Exercise interventions significantly reduced anxiety symptoms compared with nonactive controls (SMD = -0.36, 95% CI: -0.52 to -0.19; I 2 = 35%) and active treatment controls (SMD = -0.30, 95% CI: -0.39 to -0.22; I 2 = 0%). Exercise interventions also significantly reduced depressive symptoms compared with nonactive controls (SMD = -0.48, 95% CI: -0.62 to -0.34; I 2 = 44%) and active treatment controls (SMD = -0.40, 95% CI: -0.48 to -0.32; I 2 = 20%)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-11-29",
+    "pmid": "43105238",
+    "title": "The effects of different traditional Chinese fitness exercises on physical function in the older adults: a network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Geriatric",
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105238/",
+    "summary": {
+      "en": "Twenty RCTs with 1746 older adults were included. Network meta-analysis showed only Tai Chi significantly improved TUG performance versus conventional control (SMD = -0.55, 95% CI: -1.01 to -0.08, p < 0.05). No significant differences in TUG, HGS or BBS were found for Baduanjin, Yijinjing and Wuqinxi (all 95% CIs crossed zero, p > 0.05)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-11-29",
+    "pmid": "43105214",
+    "title": "Non-knee-focused vs. knee-focused exercise for patellofemoral pain: a systematic review and meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Orthopaedic",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105214/",
+    "summary": {
+      "en": "Thirteen trials (877 participants in eligible arms) were included; 11 trials contributed to meta-analysis. For overall pain, the pooled MD was 0.02 (95% CI -0.65 to 0.68; I 2 = 83.0%), with a 95% prediction interval of -1.73 to 1.76. Proximal-only pain yielded a similar estimate (MD = -0.05, 95% CI -0.75 to 0.66; I 2 = 86.0%)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-11-28",
     "pmid": "43102371",
     "title": "Effects of combined training on hormones, hematological markers, and inflammatory parameters related to intestinal permeability in individuals with obesity",
