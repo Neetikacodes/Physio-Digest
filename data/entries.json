@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-11-30",
+    "pmid": "43106617",
+    "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties",
+    "study_type": "Meta-analysis",
+    "topic": "Sports",
+    "journal": "BMC musculoskeletal disorders",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+    "summary": {
+      "en": "Of 5603 identified records, 18 reports from 10 randomized controlled trials met the inclusion criteria. Thirty-nine outcome measures were identified, but only eight were assessed in two or more reports and were eligible for meta-analysis. Primary analyses showed statistically significant pooled effects favoring MCE for transversus abdominis activation capacity (MD = 3.41 mmHg) and trunk flexor endurance (MD = 8.83 s), but neither remained statistically significant with Hartung-Knapp-Sidik-Jonkman confidence intervals, and no significant between-group differences were identified for the other meta-analyzed outcomes."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-11-30",
+    "pmid": "43105059",
+    "title": "Exploratory immune signatures associated with exercise in pediatric solid tumors",
+    "study_type": "Randomized trial",
+    "topic": "Paediatric",
+    "journal": "Frontiers in immunology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105059/",
+    "summary": {
+      "en": "The exercise intervention did not affect the relative distribution of major circulating immune cell populations or NK cell phenotypes (p>0.05). However, high-dimensional analysis identified 20 immune metaclusters (MC), among which three (MC-01, MC-02 and MC-04) showed significant nominal, but not adjusted, group-by-time interactions. The relative abundance of MC-01 (+11.3%) and to a much lesser degree of MC-02 (+0.9%) increased in controls but both populations decreased in the exercise group (-2.0% and -3.1%, respectively) whereas the MC-04 population decreased in controls (-4.4%) while increasing with the exercise intervention (+5.0%)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-11-30",
+    "pmid": "43104928",
+    "title": "Comparative effectiveness of traditional Chinese exercises as complementary cardiac rehabilitation strategies after percutaneous coronary intervention: a systematic review and network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Frontiers in cardiovascular medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104928/",
+    "summary": {
+      "en": "A total of 38 studies were included in this network meta-analysis that tested 6 TCE interventions and included 3,343 patients. The quality assessment of included studies revealed that 1 was high risk and 37 studies had some concerns. TCE interventions included Baduanjin (BDJ), Tai Chi (TC), Wu Qinxi (WQX), Tai Chi Yunshou (TCYS), Tai Chi Ball + Baduanjin (TCB + BDJ), and Baduanjin + Yi Jinjing (BDJ + YJJ)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-11-29",
     "pmid": "43105491",
     "title": "The Comprehensive Impact of Exercise Intervention on the Mental Health of Patients With Depression and Anxiety: A Systematic Review and Meta-Analysis",
