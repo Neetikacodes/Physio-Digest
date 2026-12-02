@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-03",
+    "pmid": "43122944",
+    "title": "Effects of Traditional Chinese Acupoint Massage Combined with Tailored Tai Chi on Low Back Pain in Patients with Lumbar Disc Herniation: A Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Complementary medicine research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122944/",
+    "summary": {
+      "en": "The primary outcome ODI decreased significantly more in the IG than in the CG (from 26.58 ± 7.79 to 9.67 ± 3.10 vs. 28.72 ± 9.25 to 15.69 ± 4.26; adjusted mean difference = 3.88, 95% CI: 0.50-7.27, p = 0.026). VAS scores improved on the 0-10 scale from 6.47 ± 1.47 to 2.21 ± 0.96 in the IG and from 6.71 ± 1.32 to 2.92 ± 0.99 in the CG, with an adjusted between-group difference of 0.47 (95% CI: 0.18-1.43, p = 0.012)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-03",
+    "pmid": "43122942",
+    "title": "Effect of Electroacupuncture Combined with Dexmedetomidine on Postoperative Cognitive Dysfunction in Hip and Knee Arthroplasty Patients",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Complementary medicine research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122942/",
+    "summary": {
+      "en": "Of the 120 randomized participants (mean [SD] age, 72.9 ± 5.9 years), 113 completed the study. The incidence of POCD was significantly lower in the EA+Dex group (10%) compared with the EA group (30%) and the Dex group (32.5%) (p < 0.05). Additionally, postoperative serum levels of S-100β, TNF-α, and IL-6 were significantly reduced in the combination group compared with the monotherapy groups (p < 0.05)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-03",
+    "pmid": "43122229",
+    "title": "Effect of Perioperative Electroacupuncture on Postoperative Inflammation and Short-Term Outcomes in Older Patients with Hip Fracture: A Randomized Sham-Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Geriatric",
+    "journal": "Clinical interventions in aging",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122229/",
+    "summary": {
+      "en": "Mean POD2 CRP concentrations were 63.28 (SD 29.19) mg/L in the sham-control group and 63.65 (SD 31.75) mg/L in the electroacupuncture group, corresponding to a mean difference of 0.37 mg/L (95% CI -21.44 to 22.19; P=0.972). Baseline-adjusted analyses yielded the same overall inference. Exploratory clinical outcomes showed favorable numerical differences for electroacupuncture in functional recovery, delirium, major complications, and 1-month mortality, while no intervention-related adverse events were recorded."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-01",
     "pmid": "43116545",
     "title": "Unraveling the Best Practice: A Head-to-Head Comparison of Joint Mobilization and Trigger Point Therapy for TMJ Management-Randomized Controlled Trial",
