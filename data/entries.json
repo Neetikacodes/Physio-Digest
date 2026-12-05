@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-05",
+    "pmid": "43134793",
+    "title": "Structured exercise and exercise-based rehabilitation for anxiety, depression and psychological distress in lung cancer patients and survivors: an umbrella review of systematic reviews and meta-analyses",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Frontiers in psychiatry",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134793/",
+    "summary": {
+      "en": "Twenty-five reviews were eligible after publication-date verification, including 20 with pooled psychological outcomes. AMSTAR-2 confidence was high in one review, low in 12 and critically low in 12. Overview-level certainty was low or very low."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-05",
+    "pmid": "43129752",
+    "title": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power",
+    "study_type": "Randomized trial",
+    "topic": "Sports",
+    "journal": "Journal of sports science & medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129752/",
+    "summary": {
+      "en": "Upper body push power is a critical factor in numerous sports, and coaches often seek effective methods like conditioning activities (CA) to acutely enhance performance through post-activation performance enhancement (PAPE). While various CAs have been studied, comparisons between opposite ends of the intensity spectrum, high-load versus low-load ballistic activities, remain unclear in upper body research. Twenty-eight trained male athletes (age 24.86 ± 2.62 years) completed three conditions in a randomized within-subject crossover design: High-Load Bench Press (HLBP), Ballistic Medicine-Ball Throw (BMT), and an active Control Condition (CC)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-05",
+    "pmid": "43129750",
+    "title": "Effects of Blood Flow Restriction Training with Power-Loss Monitoring Versus Alternative Squat-Training Strategies on Countermovement-Jump Performance in Collegiate Female Basketball Players: A Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "General",
+    "journal": "Journal of sports science & medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129750/",
+    "summary": {
+      "en": "To compare blood flow restriction training with power-loss monitoring (BFRT-PL), blood flow restriction training (BFRT), power-loss monitoring training (PL), and resistance training (RT) for countermovement-jump (CMJ) and related lower-limb performance in collegiate female basketball players. Forty players were randomized (1:1:1:1) and trained twice weekly for 8 weeks. BFRT-PL and BFRT used 30%-40% one-repetition maximum (1RM) with 70% estimated individualized arterial occlusion pressure; BFRT-PL terminated sets at 10% power loss, whereas BFRT used fixed repetitions."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-04",
     "pmid": "43129773",
     "title": "Mechanical Output and Post-exercise Jump Responses to Percentage-Based, Repetitions-in-Reserve, and Velocity-Based Back-Squat Training in Trained Sprinters: A Randomized Crossover Study",
