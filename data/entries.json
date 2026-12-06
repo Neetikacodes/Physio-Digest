@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-06",
+    "pmid": "43140080",
+    "title": "Unpacking what works in home rehabilitation in relation to contexts, mechanisms, and outcomes in a qualitative scoping review",
+    "study_type": "Systematic review",
+    "topic": "Geriatric",
+    "journal": "BMC geriatrics",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140080/",
+    "summary": {
+      "en": "A total of 62 qualitative studies were included. Analysis identified three categories with subcategories. The categories are (1) Professional knowledge and approach, (2) Home and everyday life, and (3) Focus on personalisation."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-06",
+    "pmid": "43129731",
+    "title": "Morphological and Functional Adaptations of the Triceps Surae Complex to Eccentric Quasi-Isometric versus Eccentric Resistance Exercise in Healthy, Regularly Trained Adults: A Randomised Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Journal of sports science & medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129731/",
+    "summary": {
+      "en": "Eccentric quasi-isometric (EQI) contractions combine isometric holding with subsequent eccentric (ECC) lengthening. Although EQI exercise has gained attention, its chronic effects remain unclear. This study compared morphological and functional adaptations to EQI and ECC resistance exercise."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-06",
+    "pmid": "43129730",
+    "title": "Effects of Exercise Type and Dose on Cardiorespiratory Fitness in Children and Adolescents: A Systematic Review and Bayesian Multilevel Network Meta-Analysis",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Journal of sports science & medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129730/",
+    "summary": {
+      "en": "Cardiorespiratory fitness (CRF), commonly assessed using maximal oxygen uptake (VO2max), is an important health marker in children and adolescents. We compared the effects of different exercise types and examined dose-response associations with CRF. PubMed, Embase, the Cochrane Library, and Web of Science were searched from inception to June 2026 for randomized controlled trials involving participants younger than 18 years."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-05",
     "pmid": "43134793",
     "title": "Structured exercise and exercise-based rehabilitation for anxiety, depression and psychological distress in lung cancer patients and survivors: an umbrella review of systematic reviews and meta-analyses",
