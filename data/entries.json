@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-07",
+    "pmid": "43144846",
+    "title": "Effects of Virtual Reality and Breathing Exercises on Symptoms and Quality of Life in Patients Receiving Hemodialysis: A Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Pain",
+    "journal": "Nursing & health sciences",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144846/",
+    "summary": {
+      "en": "Patients receiving hemodialysis experience physical and psychological symptoms that may impair quality of life. Non-pharmacological interventions may support symptom management. This study aimed to evaluate the effects of virtual reality and breathing exercises on dialysis-related symptoms and quality of life in patients receiving hemodialysis."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-07",
+    "pmid": "43144585",
+    "title": "Dose-response relationship between exercise and cognitive function in older people with mild cognitive impairment: a Bayesian network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Age and ageing",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144585/",
+    "summary": {
+      "en": "A total of 38 studies were included. Multicomponent exercise had the highest ranking probability and showed favourable relative effects, although comparisons with mind-body exercise and resistance training remained uncertain. Dose-response analysis indicated a nonlinear association between exercise dose and cognitive improvement."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-07",
+    "pmid": "43140069",
+    "title": "Effect of partner-administered endorphin massage before cesarean birth on preoperative anxiety and pain: a quasi-randomised controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Paediatric",
+    "journal": "BMC pregnancy and childbirth",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140069/",
+    "summary": {
+      "en": "The intervention group demonstrated significantly lower post-test VAS pain scores (- 0.84; 95% CI,-1.50 to - 0.19; p = 0.013; ηp²=0.097). The STAI-State subscale score was also significantly lower in the intervention group, with a large effect size (adjusted mean difference :-10.53; 95% CI,-14.49 to - 6.58; p < 0.001; ηp²=0.317). Serum cortisol levels were significantly lower in the intervention group (adjusted mean difference :-3.52; 95% CI,-4.96 to - 2.07; p < 0.001; ηp²=0.280)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-06",
     "pmid": "43140080",
     "title": "Unpacking what works in home rehabilitation in relation to contexts, mechanisms, and outcomes in a qualitative scoping review",
