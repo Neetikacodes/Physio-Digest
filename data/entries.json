@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-08",
+    "pmid": "43147853",
+    "title": "AI- and computer vision-assisted telerehabilitation with and without resistance training in fibromyalgia: Protocol for the FibroIA 2.0 randomized controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Pain",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147853/",
+    "summary": {
+      "en": "BACKGROUND: Fibromyalgia is a chronic primary pain condition that substantially affects physical function and quality of life. Therapeutic exercise is a first-line non-pharmacological treatment, but access to supervised rehabilitation and sustained adherence remain challenging. Artificial intelligence (AI)- and computer vision (CV)-assisted telerehabilitation may provide real-time movement feedback during home-based exercise, but its effectiveness in people with fibromyalgia has not been established."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-08",
+    "pmid": "43147779",
+    "title": "Post-supplementation performance and muscle soreness in collegiate basketball players receiving pyrroloquinoline quinone: a preliminary randomized controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "General",
+    "journal": "Journal of the International Society of Sports Nutrition",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147779/",
+    "summary": {
+      "en": "Wingate peak power was higher in PQQ than PLA (1025 ± 92 vs. 928 ± 88 W; mean difference 97 W, 95% CI 0.4 to 193.6 W; p = 0.049; d = 1.08). Exploratory relative peak power also favored PQQ (p = 0.025)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-08",
+    "pmid": "43145273",
+    "title": "The Acute Effect of Talocrural Joint Manipulation on Ankle Muscle Architecture in Patients With Stroke: A Randomized Crossover Trial",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Journal of foot and ankle research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145273/",
+    "summary": {
+      "en": "Following sham manipulation, small changes were observed in the medial gastrocnemius pennation angle (d = 0.34, p = 0.047) and lateral gastrocnemius pennation angle (r = 0.37, p = 0.027), with confidence intervals close to zero. Following active manipulation, significant acute changes were observed in the primary pennation-angle outcomes, including medial gastrocnemius (Δ pennation: r = 0.73, p < 0.001), lateral gastrocnemius (Δ pennation: r = 0.66, p < 0.001), and tibialis anterior (Δ pennation: d = 0.89, p < 0.001). Significant changes were also observed in the secondary muscle-thickness outcomes for the medial gastrocnemius (r = 0.82, p < 0.001), lateral gastrocnemius (r = 0.83, p < 0.001), and tibialis anterior (r = 0.81, p < 0.001)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-07",
     "pmid": "43144846",
     "title": "Effects of Virtual Reality and Breathing Exercises on Symptoms and Quality of Life in Patients Receiving Hemodialysis: A Randomized Controlled Trial",
