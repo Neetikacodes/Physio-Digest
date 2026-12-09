@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-09",
+    "pmid": "43156556",
+    "title": "Effects of structured aerobic exercise training on airway eosinophilic and systemic inflammatory biomarkers in adults with asthma: an updated systematic review and meta-analysis stratified by biological compartment",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "Frontiers in immunology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156556/",
+    "summary": {
+      "en": "Nine randomized trials were included and eight contributed to meta-analyses, each of which included at most five trials. The evidence was very uncertain for FeNO (5 trials; MD -3.16 ppb, 95% CI -9.96 to 3.64) and sputum eosinophil percentage (five trials, six comparisons; MD -0.77 percentage points, 95% CI -3.14 to 1.61; mainly versus breathing-exercise controls). Aerobic training probably results in little to no difference in blood eosinophil count (three trials; MD -0.002 × 109/l, 95% CI -0.030 to 0.026; moderate certainty), excluding differences larger than one fifth of the eosinophilia cut-point; most weight came from a trial with algorithm-guided inhaled corticosteroid adjustment."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-09",
+    "pmid": "43156096",
+    "title": "Short-Term Therapeutic Outcomes of High-Voltage, Long-Duration Pulsed Radiofrequency Targeting the Lumbar Sympathetic Ganglion in Patients With Painful Diabetic Peripheral Neuropathy",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Pain research & management",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156096/",
+    "summary": {
+      "en": "Both groups improved from baseline in VAS, GAD-7, PHQ-9, SIS, and TcPO2 (p < 0.05). VAS was lower with HV-LPRF than with conventional RFT at 1 week (MD -0.88, 95% CI -1.49 to -0.26; Holm-adjusted p = 0.008; Hedges' g = -0.71), 1 month (MD -1.88, 95% CI -2.59 to -1.18; adjusted p < 0.001; Hedges' g = -1.53) and 3 months (MD -1.55, 95% CI -2.26 to -0.84; adjusted p = 0.0004; Hedges' g = -1.27). All 15 secondary between-group comparisons favored HV-LPRF and remained significant after Holm-Bonferroni correction (adjusted p ≤ 0.018)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-09",
+    "pmid": "43155887",
+    "title": "Comparative Effects of Dry Needling, Routine Physiotherapy, and Their Combination on Pain, Disability and Shoulder Mobility in Individuals With Chronic Shoulder Pain and Posterior Shoulder Tightness: A Randomised Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Musculoskeletal care",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155887/",
+    "summary": {
+      "en": "Fifty-one participants were randomised to routine physiotherapy (n = 17), dry needling (DN; n = 17) or combined therapy (CT; n = 17), and all completed the intervention and follow-up assessments. Pain intensity and SPADI scores improved significantly over time in all three groups (both p < 0.001), with significant group-by-time interactions for pain (partial η2 = 0.34) and disability (partial η2 = 0.32). Pairwise comparisons revealed statistically significant differences between the DN and control groups (p = 0.04), the CT and control groups (p < 0.001) and the CT and DN groups (p < 0.001)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-08",
     "pmid": "43147853",
     "title": "AI- and computer vision-assisted telerehabilitation with and without resistance training in fibromyalgia: Protocol for the FibroIA 2.0 randomized controlled trial",
