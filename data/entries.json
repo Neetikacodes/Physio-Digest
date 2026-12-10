@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-10",
+    "pmid": "43161924",
+    "title": "The effects of repetitive transcranial magnetic stimulation on executive functions in healthy and at-risk older adults: a systematic review and meta-analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Neurological",
+    "journal": "Alzheimer's research & therapy",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161924/",
+    "summary": {
+      "en": "Seventeen studies involving 497 participants were included. Compared with sham conditions, rTMS showed small but statistically significant immediate effects on cognitive flexibility (Hedges' g = 0.31, p = .049) and working memory (Hedges' g = 0.30, p = .049), whereas no significant immediate effect was observed for inhibitory control. At follow-up, a significant effect was observed for cognitive flexibility (Hedges' g = 0.33, p = .036)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-10",
+    "pmid": "43161853",
+    "title": "Chest physiotherapy guided by electrical impedance tomography in patients with pneumonia: a pilot randomized-controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Cardiopulmonary",
+    "journal": "Respiratory research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161853/",
+    "summary": {
+      "en": "A total of 307 patients were screened and 185 were randomized (n = 92 vs. 93, control vs. EIT-guided groups)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-10",
+    "pmid": "43159702",
+    "title": "Effect of Electroacupuncture on the Gut-Skin Axis in Patients With Atopic Dermatitis and Gastrointestinal Symptoms: Protocol for a Multicenter, Randomized, Sham-Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "General",
+    "journal": "JMIR research protocols",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159702/",
+    "summary": {
+      "en": "The study was funded in August 2024, and the protocol was approved by the institutional review boards in December 2024 and February 2025. Recruitment began in March 2025, and data collection was completed in September 2026. Of 68 people screened, 60 were enrolled and randomized; 7 withdrew, and 53 completed the study."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-09",
     "pmid": "43156556",
     "title": "Effects of structured aerobic exercise training on airway eosinophilic and systemic inflammatory biomarkers in adults with asthma: an updated systematic review and meta-analysis stratified by biological compartment",
