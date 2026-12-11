@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-11",
+    "pmid": "43168987",
+    "title": "Effect of exercise interventions on executive function in children with attention deficit hyperactivity disorder: a systematic review and meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Paediatric",
+    "journal": "Frontiers in psychology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168987/",
+    "summary": {
+      "en": "Fourteen randomized controlled trials met all eligibility criteria. Exercise was associated with significant improvements in inhibitory control (Hedges' g = 0.82, 95% confidence interval [CI]: 0.50-1.13, p < 0.001; I2 = 66.7%), working memory (Hedges' g = 1.00, 95% CI: 0.54-1.45, p < 0.001; I2 = 81.3%), and cognitive flexibility (Hedges' g = 0.66, 95% CI: 0.45-0.86, p < 0.001; I2 = 32.0%). Subgroup analyses suggested that exercise characteristics may influence the magnitude of these effects; however, several categories still contained few studies and showed substantial heterogeneity."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-11",
+    "pmid": "43165046",
+    "title": "Resistance training during chemotherapy increases muscle strength and physical function in patients with malignant lymphoma-The STAY STRONG TRIAL",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165046/",
+    "summary": {
+      "en": "Forty-two patients were randomized and 83% completed post-intervention assessment. Attendance at the supervised exercise program was 77% (IQR 58-88). No statistically significant difference was observed between the two groups in appendicular lean mass 0.31 kg (95% CI: - 0.90;1.52, p = 0.60)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-11",
+    "pmid": "43164906",
+    "title": "Measuring Breathlessness in Interstitial Lung Disease: the Role of Dyspnea Scales As Prognostic Tools and Pulmonary Rehabilitation Outcomes - a Systematic Review",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Lung",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164906/",
+    "summary": {
+      "en": "Twenty-eight studies were included: 12 prognostic and 16 PR studies (eight RCTs). Eight prognostic studies were at high risk of bias. The Medical Research Council dyspnea scale and its modified version (MRC/mMRC) showed the most consistent, although methodologically limited, prognostic evidence: baseline scores were associated with mortality in idiopathic pulmonary fibrosis, and longitudinal increases with progression and mortality in other ILDs."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-10",
     "pmid": "43161924",
     "title": "The effects of repetitive transcranial magnetic stimulation on executive functions in healthy and at-risk older adults: a systematic review and meta-analysis",
