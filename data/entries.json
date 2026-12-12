@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-12",
+    "pmid": "43167878",
+    "title": "Contralesional plantar peripheral electrical stimulation combined with contralesional posterior parietal cortex repetitive transcranial magnetic stimulation promotes lower-limb motor recovery in stroke patients with hemiparesis: a randomized, double-blind, factorial controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Journal of neuroengineering and rehabilitation",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167878/",
+    "summary": {
+      "en": "Baseline characteristics were comparable among the four groups. After the intervention, FMA-LE scores were 19.40 ± 3.21, 21.00 ± 3.10, 21.12 ± 3.16, and 25.60 ± 2.80, respectively. Compared with the control group, the real PES group, real PPC-TMS group, and combined group showed higher post-intervention FMA-LE scores by 1.60, 1.70, and 6.20 points, respectively (all P < 0.05)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-12",
+    "pmid": "43167724",
+    "title": "The effect of functional inspiratory muscle training on diaphragm function and core stabilisation in patients with chronic non-specific low back pain: a randomised controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Cardiopulmonary",
+    "journal": "BMC musculoskeletal disorders",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167724/",
+    "summary": {
+      "en": "After baseline adjustment, post-treatment diaphragm thickness was greater in the F-IMT group than in the control group (adjusted difference, 2.434 mm; 95% confidence interval [CI], 1.714 to 3.261; P < .001; partial eta-squared [ηp²] = 0.446). The F-IMT group also had lower pain and higher respiratory muscle strength, core endurance, and diaphragm mobility than the control group (all P ≤ .010). A significant group-by-baseline interaction was found for ODI (P < .001; ηp²=0.249)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-12",
+    "pmid": "43164307",
+    "title": "Effects of Rocabado Myofunctional Training on Occlusal Dynamics and Clinical Outcomes in Patients with Bruxism: A T-scan-based Controlled Study",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "The journal of contemporary dental practice",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164307/",
+    "summary": {
+      "en": "After 8 weeks of intervention, the OT, DT, and COF displacement in the experimental group were significantly lower than those in the control group and at baseline levels. The balance of bilateral occlusal force distribution in the experimental group was significantly better than that in the control group (p < 0.001). The VAS score of the experimental group was significantly lower than that of the control group (p < 0.05), and the JFLS score was also significantly lower (p < 0.001)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-11",
     "pmid": "43168987",
     "title": "Effect of exercise interventions on executive function in children with attention deficit hyperactivity disorder: a systematic review and meta-analysis",
