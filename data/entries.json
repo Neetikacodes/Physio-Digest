@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-13",
+    "pmid": "43169945",
+    "title": "High-intensity aerobic, resistance, and combined exercise to improve cognition in stroke or dementia: a systematic review with targeted meta-analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Sports",
+    "journal": "PeerJ",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169945/",
+    "summary": {
+      "en": "We included 40 studies comprising of 3,240 participants (n = 24 aerobic, n = 10 resistance, n = 6 combined); of these studies, 15 involved individuals post stroke. Risk of bias for the included studies ranged from low to moderate. Fifteen, 10, and three interventions of aerobic, resistance, and combined exercise, respectively, demonstrated significant improvement in at least one cognitive outcome post-intervention."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-13",
+    "pmid": "43168664",
+    "title": "Optimal exercise types and doses for improving balance function among older adults living in residential care: a systematic review and dose-response network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Geriatric",
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168664/",
+    "summary": {
+      "en": "A total of 24 studies were included in the systematic review. Overall exercise demonstrated a positive dose-response association with balance improvement, with the greatest benefit observed at approximately 900 MET-min/week (MD = 5.56, 95% CrI: 2.68, 8.6). Stratified analyses by exercise modality showed that balance training and combined exercise training were significantly associated with improved balance function, although the optimal doses varied across modalities."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-13",
+    "pmid": "43168590",
+    "title": "Efficacy of home-based physical activity with or without virtual reality or telerehabilitation in people with Parkinson's disease: a systematic review and meta-analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Neurological",
+    "journal": "Frontiers in neurology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168590/",
+    "summary": {
+      "en": "Twenty-five articles from 24 studies (n = 2067) were included. The experimental group improved more significantly in ADL (SMD = -0.78, 95% CI = -1.03 to -0.26, p = 0.003), QoL (SMD = -0.29, 95% CI = -0.49 to -0.10, p = 0.003), motor symptom (MD = -1.89, 95% CI = -2.56 to -1.22, p < 0.00001), balance confidence (MD = 23.29, 95% CI = -18.63 to 27.94, p < 0.00001), physical performance (SMD = 0.14, 95% CI = -0.01 to 0.27, p = 0.03), rates of fall (MD = 0.64, 95% CI = 0.45 to 0.89, p = 0.008) and fall efficacy (MD = -3.04, 95% CI = -4.09 to -2.00, p < 0.00001) post-intervention. However, for global cognitive function, the result favoured control group (MD = -3.68, 95% CI = -3.85 to -3.51, p < 0.00001) post-intervention."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-12",
     "pmid": "43167878",
     "title": "Contralesional plantar peripheral electrical stimulation combined with contralesional posterior parietal cortex repetitive transcranial magnetic stimulation promotes lower-limb motor recovery in stroke patients with hemiparesis: a randomized, double-blind, factorial controlled trial",
