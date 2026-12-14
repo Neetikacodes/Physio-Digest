@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-14",
+    "pmid": "43172756",
+    "title": "Non-invasive stimulation of the greater occipital nerve paired with attention-demanding auditory perceptual learning for chronic tonal tinnitus: protocol for a double-blind, sham-controlled randomised controlled trial in Dublin, Ireland",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "BMJ open",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172756/",
+    "summary": {
+      "en": "INTRODUCTION: Predictive coding frameworks have been used to explain how maladaptive changes in auditory input, attention and prior expectations might contribute to tinnitus persistence. Meanwhile, non-invasive transcutaneous electrical (direct-current) stimulation of the greater occipital nerve (NITESGON) is proposed to engage the locus coeruleus-norepinephrine system and thereby facilitate arousal/consolidation processes that can stabilise learning-related neuroplasticity. Moreover, auditory frequency discrimination training (ADT) improves frequency discrimination thresholds, although evidence for improvement in tinnitus symptoms is limited."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-14",
+    "pmid": "43172299",
+    "title": "Optimal exercise for improving the health problems of patients with chronic musculoskeletal pain: A systematic review and network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Orthopaedic",
+    "journal": "Medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172299/",
+    "summary": {
+      "en": "Ultimately, 26 randomized controlled trials involving 1547 patients and 4 different exercise modalities were included in the network meta-analysis. The findings demonstrated that most exercise forms positively impacted sleep quality and pain reduction compared to standard care in patients with CMP. Specifically, aerobic exercise (AE) showed the highest efficacy in improving sleep quality (SMD = -0.44, 95% confidence interval = -0.72--0.16, P = .002), while mind-body exercise (ME) was most effective for pain reduction (mean difference = -1.24, 95% confidence interval = -1.94--0.55, P < .001)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-14",
+    "pmid": "43168350",
+    "title": "Behaviour Change Techniques in Randomized Controlled Trials of Exercise Interventions for Cirrhosis: A Systematic Review",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+    "year": "2027",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168350/",
+    "summary": {
+      "en": "Exercise is increasingly recommended for patients with cirrhosis, yet benefits depend on sustained participation, which varies widely. This review identified behaviour change techniques (BCTs) in randomized controlled trials (RCTs) of exercise in cirrhosis and described patterns in relation to adherence, attrition, and clinical outcomes. A systematic review was conducted according to PRISMA guidelines."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-13",
     "pmid": "43169945",
     "title": "High-intensity aerobic, resistance, and combined exercise to improve cognition in stroke or dementia: a systematic review with targeted meta-analysis",
