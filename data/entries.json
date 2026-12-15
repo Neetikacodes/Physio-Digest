@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-16",
+    "pmid": "43174909",
+    "title": "Effects of Vitamin K2 Supplementation on Soleus Muscle Cross-Sectional Area and Blood Markers During Immobilization and Rehabilitation After Ankle Fracture: A Pilot Double-Blind Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Nutrients",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174909/",
+    "summary": {
+      "en": "Serum MK-7 was higher in the MK-7 group than in the PLA group after both immobilization (p = 0.005) and rehabilitation (p = 0.015). Injured-leg soleus CSA changed over time (p = 0.001), decreasing during immobilization by 12.8 ± 10.9% in the PLA group and by 11.7 ± 14.0% in the MK-7 group, with no between-group difference (p = 0.678) and no group-by-time interaction (p = 0.456). Baseline-adjusted between-group differences (MK-7 minus PLA) were 0.44 cm2 (95% CI -1.94 to 2.83) at week 6 and 1.50 cm2 (95% CI -0.88 to 3.89) at week 12."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-16",
+    "pmid": "43174889",
+    "title": "Stronger Through the Transition: Evaluating the Effect of Creatine and Resistance Training on Body Composition, Strength, and Sleep in Perimenopause",
+    "study_type": "Randomized trial",
+    "topic": "Women's health",
+    "journal": "Nutrients",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174889/",
+    "summary": {
+      "en": "Compared to CON, both CM [mean difference (MD) ± standard error (SE): 1.052 ± 0.474 kg; p = 0.096] and PL (0.672 ± 0.442 kg; p = 0.407) had non-significant increases in LST. Muscle size increased in CM compared to CON (MuA: 6.11 ± 2.19 cm2; mCSA: 3.22 ± 1.051 cm2; p = 0.011--0.023), with no changes in PL. No treatment effects were observed for MuD, EI, or sleep."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-16",
+    "pmid": "43173383",
+    "title": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Neurological",
+    "journal": "BMC neurology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173383/",
+    "summary": {
+      "en": "Of 346 studies screened, 10 were included, most commonly using case-control designs (n = 9). Included studies comprised 93,474 subjects at 1 day and 1,366,036 at 7 days. Five studies used a composite CCVE definition; none examined stroke in isolation."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-14",
     "pmid": "43172756",
     "title": "Non-invasive stimulation of the greater occipital nerve paired with attention-demanding auditory perceptual learning for chronic tonal tinnitus: protocol for a double-blind, sham-controlled randomised controlled trial in Dublin, Ireland",
