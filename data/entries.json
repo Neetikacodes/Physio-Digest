@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-17",
+    "pmid": "43195092",
+    "title": "Traditional Chinese medicine pulmonary rehabilitation interventions for improving pulmonary function and arterial blood gases in patients with AECOPD: a Bayesian network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195092/",
+    "summary": {
+      "en": "A total of 93 randomized controlled trials involving 8,433 patients were included. Compared with conventional Western medical treatment, acupuncture significantly improved forced expiratory volume in 1 s (FEV1) (MD = 0.80, 95% CrI: 0.49-1.10) and forced vital capacity (FVC) (MD = 0.64, 95% CrI: 0.31-0.97) in patients with AECOPD. Traditional Chinese exercises combined with Chinese herbal foot baths ranked highest for increasing partial pressure of arterial oxygen (PaO2) (MD = 25.89, 95% CrI: 8.26-43.53) and reducing partial pressure of arterial carbon dioxide (PaCO2) (MD = 18.00, 95% CrI: 5.90-30.36)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-17",
+    "pmid": "43194927",
+    "title": "The influence of muscle contraction patterns on the antihypertensive effects of exercise: an umbrella review of isometric versus dynamic exercise",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Frontiers in physiology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194927/",
+    "summary": {
+      "en": "Twenty-three meta-analyses (489 RCT inclusions; 20,111 participants) contributed 30 effect sizes (18 dynamic, 12 isometric). Compared with control, dynamic exercise (systolic blood pressure [SBP]: -5.73 mmHg, 95% CI -7.38 to -4.09; diastolic blood pressure [DBP]: -3.10 mmHg, 95% CI -4.13 to -2.08) and isometric exercise (SBP: -7.26 mmHg, 95% CI -9.50 to -5.02; DBP: -3.56 mmHg, 95% CI -4.11 to -3.00) reduced blood pressure. No statistically significant difference between contraction modes was detected (isometric minus dynamic, SBP: -1.53 mmHg, 95% CI -4.21 to 1.15, P = 0.245; DBP: -0.45 mmHg, 95% CI -1.57 to 0.67, P = 0.403), although the SBP difference favored isometric exercise in all sensitivity analyses and was significant in two."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-17",
+    "pmid": "43171581",
+    "title": "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Journal of medical Internet research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171581/",
+    "summary": {
+      "en": "Forty-eight participants completed this study. Both groups showed significant improvement in functional disability (ODI) over time. The mean ODI score decreased by 8.3 points in the intervention group and by 4.0 points in the control group."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-16",
     "pmid": "43174909",
     "title": "Effects of Vitamin K2 Supplementation on Soleus Muscle Cross-Sectional Area and Blood Markers During Immobilization and Rehabilitation After Ankle Fracture: A Pilot Double-Blind Randomized Controlled Trial",
