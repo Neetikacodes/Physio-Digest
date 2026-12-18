@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-18",
+    "pmid": "43203399",
+    "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "Sports medicine - open",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203399/",
+    "summary": {
+      "en": "Fifteen studies were included. Most involved collegiate or/and elite athletes and focused on short-term follow-up (≤ 4 weeks); few extended beyond 3 months. Pain was the most consistently assessed outcome and demonstrated marked early reductions, supported by meta-regression."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-18",
+    "pmid": "43201086",
+    "title": "Non-pharmacological and complementary interventions for primary dysmenorrhea: a scoping review of randomized controlled trials",
+    "study_type": "Systematic review",
+    "topic": "Pain",
+    "journal": "Frontiers in medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201086/",
+    "summary": {
+      "en": "Ninety unique randomized trials were mapped: acupuncture-based (n = 22), manual (n = 20), mind-body and movement-based (n = 19), nutritional/dietary (n = 21), and device-based or physical modalities (n = 8). Physiotherapy-relevant interventions occur in several categories rather than only the last group. Trials frequently reported lower menstrual pain, but protocol diversity, comparator limitations, short follow-up, and uneven adverse-event ascertainment constrain interpretation."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-18",
+    "pmid": "43200970",
+    "title": "Health promotion strategies used by physiotherapists in clinical practice to promote physical activity and address sedentary behavior: a scoping review",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200970/",
+    "summary": {
+      "en": "56 publications, involving 8,257 physiotherapists from diverse countries and clinical settings were included. Physical activity promotion was described in multiple studies, with substantial variation in definitions, practices, and reporting thresholds. Assessment received less coverage than promotion in the included literature."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-17",
     "pmid": "43195092",
     "title": "Traditional Chinese medicine pulmonary rehabilitation interventions for improving pulmonary function and arterial blood gases in patients with AECOPD: a Bayesian network meta-analysis",
