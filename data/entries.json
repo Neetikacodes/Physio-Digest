@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-19",
+    "pmid": "43209274",
+    "title": "Manipulation and mobilisation for people with neck pain compared with sham and no intervention",
+    "study_type": "Meta-analysis",
+    "topic": "Neurological",
+    "journal": "The Cochrane database of systematic reviews",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209274/",
+    "summary": {
+      "en": "Manipulation-mobilisation versus placebo or sham Manipulation-mobilisation may result in a moderate improvement in pain when compared to a placebo or sham at short-term follow-up (MD 15.14 points lower, VAS 0 to 100, 0 is no pain, 95% CI 19.88 lower to 10.40 lower; I² = 81%; 22 comparisons/21 studies, 905 participants; low-certainty evidence). Mean pain in the sham group was 38.25 points compared to 23.11 points in the intervention group, an absolute percentage change of 15% better. Subgroup analysis did not provide a robust explanation for the statistical heterogeneity."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-19",
+    "pmid": "43207837",
+    "title": "Controlled studies of Schroth-based exercise for adolescent idiopathic scoliosis: a scoping review",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Frontiers in rehabilitation sciences",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207837/",
+    "summary": {
+      "en": "Thirty-four reports representing 28 studies and 1,478 patients with AIS were included. Seventeen studies were randomized. Twenty-four studies evaluated a course of treatment, and 4 examined responses during a single testing session (3 within-participant comparisons and 1 randomized parallel-group comparison)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-19",
+    "pmid": "43207058",
+    "title": "Comparative effectiveness of strengthening-focused exercise versus other conservative treatments for rotator cuff pathology: a systematic review and meta-analysis of randomized controlled trials",
+    "study_type": "Systematic review",
+    "topic": "Orthopaedic",
+    "journal": "BMC sports science, medicine & rehabilitation",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207058/",
+    "summary": {
+      "en": "Fifteen trials (N = 1084) were included. Ultra-short term (≤ 3 weeks): pain favored other conservative treatments (MD 1.54, 95% CI 1.19 to 1.90; I2 = 30%; moderate certainty). Short term (4-12 weeks): effects were uncertain for pain (MD 0.88, 95% CI - 0.20 to 1.96; I2 = 97%; very low certainty) and disability/function (SPADI: MD - 0.75, 95% CI - 9.83 to 8.34; I2 = 93%; very low certainty)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-18",
     "pmid": "43203399",
     "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review",
