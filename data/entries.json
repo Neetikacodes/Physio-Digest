@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-21",
+    "pmid": "43210793",
+    "title": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210793/",
+    "summary": {
+      "en": "Pain intensity significantly decreased (p < 0.001) in both groups, showing better results in the PE group (p = 0.023). Plantar fascia thickness and echogenic pattern reported benefits (p < 0.001) in both groups, with statistically significant differences in favor of the PE group (p < 0.001). Achilles tendon thickness decreased (p < 0.001) in both groups."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-21",
+    "pmid": "43210582",
+    "title": "The effectiveness of intraoral balloon dilation combined with K-point stimulation in patients with stroke-associated trismus and dysphagia: A randomized controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210582/",
+    "summary": {
+      "en": "This study aims to evaluate the effectiveness of intraoral balloon dilation combined with K-point stimulation on mouth opening and swallowing functions in patients with stroke-associated trismus and dysphagia. Sixty-eight patients with stroke-associated trismus and dysphagia were randomized into 2 equal groups. The control group (n = 34) comprised 26 men and 8 women, with a mean age of 51.29 ± 11.47 years, while the intervention group (n = 34) comprised 20 men and 14 women, with a mean age of 49.41 ± 12.76 years."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-21",
+    "pmid": "43210430",
+    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+    "study_type": "Randomized trial",
+    "topic": "Women's health",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210430/",
+    "summary": {
+      "en": "Intent-to-treat and complete-case analyses found significant experimental group by reproductive stage interactions for episodic memory (p's < 0.01) and the executive function of set-shifting (p's < 0.05). Posthocs showed that RT improved episodic memory in perimenopausal females, whereas RT improved set-shifting in early postmenopausal females. Additionally, compared with CON, RT increasing task-induced total hemoglobin concentration in the left dorsolateral prefrontal cortex only among early postmenopausal females."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-20",
     "pmid": "43216079",
     "title": "Sex Differences in Trunk Kinematics During Landing: Implications for Biomechanical Pathways Linked to Non-contact ACL Injury Risk: A Systematic Review",
