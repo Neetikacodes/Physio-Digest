@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-22",
+    "pmid": "43222334",
+    "title": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation - A systematic review",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222334/",
+    "summary": {
+      "en": "Mitochondrial capacity is a critical determinant of functional recovery and fatigue resistance in musculoskeletal rehabilitation, but early-phase loading restrictions often limit conventional exercise strategies. Blood flow restriction (BFR) training may help overcome this limitation by providing a low-load stimulus for metabolic adaptation. We examined BFR-related metabolic and mitochondrial responses in human skeletal muscle, focusing on oxygen kinetics and AMPK-PGC-1alpha signaling."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-22",
+    "pmid": "43222241",
+    "title": "Efficacy of Digital Rehabilitation Technologies in Improving Upper Extremity Function and Activities of Daily Living in Patients After Stroke: Systematic Review and Network Meta-Analysis",
+    "study_type": "Systematic review",
+    "topic": "Neurological",
+    "journal": "Journal of medical Internet research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222241/",
+    "summary": {
+      "en": "A total of 91 RCTs were included. For FMA-UE, BCI (mean difference [MD] 4.35, 95% credible interval [CrI] 2.75 to 5.94), RAT (MD 3.11, 95% CrI 2.15 to 4.08), and VR (MD 3.11, 95% CrI 1.79 to 4.42) all significantly improved outcomes compared with conventional rehabilitation treatment (CT). For WMFT, BCI (MD 5.80, 95% CrI 1.05 to 10.56) and RAT (MD 4.39, 95% CrI 0.95 to 7.82) outperformed CT, whereas VR did not."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-22",
+    "pmid": "43219209",
+    "title": "A Comparison of Aerobic Exercise and Spinal Stabilization Exercise in Individuals With Primary Dysmenorrhea",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Pain research & management",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219209/",
+    "summary": {
+      "en": "Both groups showed improvements in pain intensity, menstrual symptoms, and the number of analgesics used for menstrual pain (p < 0.05). No significant group × time interactions were observed for pain intensity or menstrual symptoms (p > 0.05). However, a significant group × time interaction was found for analgesic use (p < 0.001), with a greater reduction in the SE group than in the AE group."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-21",
     "pmid": "43210793",
     "title": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial",
