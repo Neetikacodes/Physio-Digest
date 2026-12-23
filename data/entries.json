@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-23",
+    "pmid": "43228377",
+    "title": "Effectiveness of yoga for women with premenstrual syndrome: a systematic review and meta-analysis of randomized controlled trials",
+    "study_type": "Meta-analysis",
+    "topic": "Pain",
+    "journal": "Annals of behavioral medicine : a publication of the Society of Behavioral Medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228377/",
+    "summary": {
+      "en": "Of 102 records initially identified, 15 articles from 13 RCTs met the inclusion criteria. The meta-analysis revealed that yoga significantly reduced the overall PMS symptom severity compared to inactive controls (9 RCTs, standardized mean difference [SMD] = -1.23, 95% CI: -1.89 to -0.57, P = .0003) and active controls (5 RCTs, SMD = -1.06, 95% CI: -2.08 to -0.03, P = .0428). The meta-analysis revealed a nonsignificant moderate effect for pain (3 RCTs, SMD = -0.73, 95% CI: -1.50 to 0.04, P = .0636) compared to inactive controls, as well as a small effect for pain (2 RCTs, SMD = -0.32, 95% CI: -1.03 to 0.39, P = .3815) compared to active-control groups."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-23",
+    "pmid": "43227232",
+    "title": "Structured exercise and glycated hemoglobin in adults with type 2 diabetes: A Bayesian network meta-analysis and exploratory dose-response analysis",
+    "study_type": "",
+    "topic": "General",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227232/",
+    "summary": {
+      "en": "We compared clinically interpretable exercise modalities for reducing glycated hemoglobin (HbA1c) in adults with type 2 diabetes and explored associations with protocol-defined weekly exercise dose. Six databases were searched from inception through the final search for randomized controlled trials. Bayesian random-effects network meta-analysis was the primary framework, with frequentist validation."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-23",
+    "pmid": "43226385",
+    "title": "Early Interventional Treatments for the Prevention of Postherpetic Neuralgia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "study_type": "Meta-analysis",
+    "topic": "Neurological",
+    "journal": "Pain physician",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226385/",
+    "summary": {
+      "en": "Twenty-two randomized reports of separate trials described 2,617 randomized or initially assigned participants; pooled estimates used the arm-level outcome denominators reported by each trial. The main modality-specific nerve-block analysis included 6 trials and 1,042 participants (risk ratio [RR], 0.53; 95% confidence interval [CI], 0.32-0.89; I² = 52.6%). A secondary cross-modality analysis retained under the registered eligibility framework included 9 trials and 1,372 participants (RR 0.56, 95% CI, 0.42-0.75; I² = 37.0%)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-22",
     "pmid": "43222334",
     "title": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation - A systematic review",
