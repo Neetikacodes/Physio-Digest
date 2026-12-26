@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-26",
+    "pmid": "43238649",
+    "title": "Effects of Transcranial Direct Current Stimulation Combined with Exercise in Patients with Fibromyalgia: A Systematic Review",
+    "study_type": "Systematic review",
+    "topic": "Pain",
+    "journal": "Journal of functional morphology and kinesiology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238649/",
+    "summary": {
+      "en": "Ten studies involving n = 636 participants were included. Most applied anodal tDCS over the M1 at 2 mA for 20 min alongside therapeutic exercise. Several studies reported significant improvements in pain (p = 0.007; d = 0.73), motor performance (p = 0.002-0.016), fatigue (MD = -9.8; p = 0.028), and sleep quality (MD = -14.4; p = 0.002)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-26",
+    "pmid": "43238040",
+    "title": "Effect of Exercise Interventions on Physical Function, Fatigue, and Quality of Life in Adults with Multiple Myeloma: A Systematic Review of Randomized Controlled Trials",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Current oncology (Toronto, Ont.)",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238040/",
+    "summary": {
+      "en": "Multiple myeloma is associated with impaired physical function, fatigue, skeletal complications, and reduced quality of life, which may complicate exercise prescription. This systematic review evaluated the effectiveness, safety, and feasibility of exercise interventions in adults with multiple myeloma. PubMed, Scopus, Web of Science, and Cochrane CENTRAL were searched from inception, and the searches were re-run and fully documented in November 2026 because the records of the original search could not be retrieved."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-26",
+    "pmid": "43237762",
+    "title": "The Effects of Slow-Breathing Interventions on Blood Pressure Parameters in Adults with Hypertension: A Systematic Review with Meta-Analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Cardiopulmonary",
+    "journal": "Advances in respiratory medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237762/",
+    "summary": {
+      "en": "Eight reports were included in the systematic review, with five independent trial datasets contributing to the meta-analysis. The primary DerSimonian-Laird analyses favored slow breathing for both SBP (MD = -8.67 mmHg, 95% CI from -15.58 to -1.77) and DBP (MD = -5.00 mmHg, 95% CI from -9.17 to -0.82). However, statistical significance was not maintained under REML-Hartung-Knapp inference, which yielded wider confidence intervals encompassing the null effect for both outcomes."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-25",
     "pmid": "43238664",
     "title": "Effects of Acute Caffeine Ingestion on Mean and Mean Propulsive Velocity During Resistance Exercise in Trained Men: A Randomized Controlled Trial",
