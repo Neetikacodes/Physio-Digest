@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-27",
+    "pmid": "43238023",
+    "title": "Overall Effect of Structured Exercise on Cancer-Related Fatigue and Its Association with Prescribed Weekly Exercise Duration: A Systematic Review and Multilevel Meta-Analysis of Randomised Controlled Trials",
+    "study_type": "Meta-analysis",
+    "topic": "General",
+    "journal": "Current oncology (Toronto, Ont.)",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238023/",
+    "summary": {
+      "en": "Cancer-related fatigue (CRF) is common and disabling, and whether greater prescribed weekly exercise duration is associated with greater benefit remains uncertain. We evaluated the overall effect of structured exercise on CRF and its linear and nonlinear associations with prescribed weekly exercise duration. We searched PubMed, Embase, Web of Science, and the Cochrane Central Register of Controlled Trials from inception to 29 August 2026 for randomised controlled trials published in English or Chinese."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-27",
+    "pmid": "43236061",
+    "title": "From distal adaptation to clinical outcomes: foot- and ankle-targeted exercise for patellofemoral pain-a systematic review and meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "Frontiers in physiology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236061/",
+    "summary": {
+      "en": "Eleven reports represented 10 randomized investigations; six independent trials contributed to nine meta-analyses (k = 2-4). Adjunctive foot- and ankle-targeted exercise favored pain reduction (MD -2.12 on a 0-10 scale; primary REML-normal 95% CI -2.84 to -1.41; DL-normal 95% CI -2.84 to -1.41) and knee-extensor strength (Hedges' g 0.42; primary 95% CI 0.01 to 0.82). The more conservative modified-HK intervals included zero for both outcomes."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-27",
+    "pmid": "43235415",
+    "title": "Effect of core stabilization exercises on balance and quality of life among patients with total knee replacement in Gaza Strip, Palestine: a randomized controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Trials",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235415/",
+    "summary": {
+      "en": "Both groups showed significant improvements over time in pain intensity, lower-limb function, balance, and quality of life (p < 0.05). The intervention group showed greater improvement in BBS scores from 35.72 ± 8.95 at baseline to 53.33 ± 1.84 at week 10, compared with 39.11 ± 8.37 to 43.33 ± 8.89 in the control group. Physical Functioning improved from 28.78 ± 1.83 to 61.90 ± 15.73 in the intervention group, compared with 29.33 ± 1.57 to 48.33 ± 12.60 in the control group."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-26",
     "pmid": "43238649",
     "title": "Effects of Transcranial Direct Current Stimulation Combined with Exercise in Patients with Fibromyalgia: A Systematic Review",
