@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-28",
+    "pmid": "43244048",
+    "title": "Aerobic Exercise Improves Executive Function After Traumatic Brain Injury via Changes to the Functional Connectivity of the Anterior Cingulate Cortex",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "The European journal of neuroscience",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244048/",
+    "summary": {
+      "en": "Executive dysfunction affects nearly 50% of individuals with traumatic brain injuries (TBIs), yet interventions targeting the underlying neural mechanisms remain limited. This study examined whether aerobic exercise modulates functional connectivity to improve executive function in individuals with mild TBI and identified the neural pathways mediating these improvements. In this secondary analysis of a 12-week pilot randomized controlled trial, participants with mild TBI (n = 24) were randomized to aerobic exercise (n = 12) or active balance control (n = 12)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-28",
+    "pmid": "43235181",
+    "title": "Applications of MyotonPRO in the upper limb: a scoping review of orthopaedic, traumatologic, rehabilitation, and sports medicine evidence",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "BMC musculoskeletal disorders",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235181/",
+    "summary": {
+      "en": "A total of 243 original studies were analyzed. The MyotonPRO device was used primarily to assess physiological variability in muscle properties, analyze side-to-side asymmetry, evaluate the biomechanical properties of soft tissues, and monitor the effects of physical exercise and training loads. In addition, the device was used to assess the effects of physiotherapy and rehabilitation, as well as changes associated with selected diseases and injuries."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-28",
+    "pmid": "43229654",
+    "title": "Effects of Traditional Resistance Training and Low-Load Blood Flow Restriction Training on Serum Asprosin and TNF-α in Men With Type 2 Diabetes: A Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "General",
+    "journal": "Journal of diabetes research",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229654/",
+    "summary": {
+      "en": "Different training methods can have different effects on the levels and responses of diabetes-related adipokines. The aim of this research was to investigate the effect of traditional resistance training (RT) and low-load blood flow restriction on serum levels of asprosin and TNF-α in men with Type 2 diabetes. In this a randomized controlled trial, 45 men with Type 2 diabetes were selected through purposive sampling and randomly assigned to three equal groups (n = 15): RT, blood flow restriction training (BFRT), and control group (CON)."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-27",
     "pmid": "43238023",
     "title": "Overall Effect of Structured Exercise on Cancer-Related Fatigue and Its Association with Prescribed Weekly Exercise Duration: A Systematic Review and Multilevel Meta-Analysis of Randomised Controlled Trials",
