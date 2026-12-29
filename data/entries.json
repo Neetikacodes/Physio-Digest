@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-29",
+    "pmid": "43249855",
+    "title": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials",
+    "study_type": "Systematic review",
+    "topic": "Geriatric",
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249855/",
+    "summary": {
+      "en": "Ninety-seven trials (9,665 participants) were included; 59 contributed to at least one primary network. Risk of bias was high for 76 of 150 results (51%). Compared with control, grip strength was higher after resistance training (mean difference 3.45 kg, '95% confidence interval (CI) 2.30 to 4.60; very low confidence), multicomponent training (2.67 kg, 1.75 to 3.58; low confidence) and mind-body exercise (2.41 kg, 0.60 to 4.22; low confidence); these differences were below the 5-kg minimal clinically important difference, and heterogeneity and inconsistency were substantial."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-29",
+    "pmid": "43249541",
+    "title": "Low-intensity extracorporeal shock-wave therapy combined with aerobic exercise in diabetic peripheral neuropathy: a randomized sham-controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Frontiers in endocrinology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249541/",
+    "summary": {
+      "en": "At six weeks, serum NOx increased more in the active-treatment group than in the sham group (between-group difference in change, 11.14 µmol/L; 95% confidence interval [CI], 10.84-11.44), as did blood flow (12.16 mL/min/100 g; 95% CI, 11.08-13.23). Neuropathic pain decreased more with active treatment (difference in change, -2.97 points; 95% CI, -3.24 to -2.71). Greater increases were also observed in resting skin perfusion (12.99 PU; 95% CI, 10.41-15.58), the acetylcholine-evoked perfusion response (34.28 PU; 95% CI, 25.66-42.90), and the thermal perfusion response at 35 °C (13.71 PU; 95% CI, 9.56-17.85)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-29",
+    "pmid": "43249414",
+    "title": "Home-based cardiac rehabilitation for long-term quality of life and major adverse cardiovascular events in patients with acute myocardial infarction: a systematic review and meta-analysis of randomized controlled trials",
+    "study_type": "Systematic review",
+    "topic": "Cardiopulmonary",
+    "journal": "Frontiers in cardiovascular medicine",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249414/",
+    "summary": {
+      "en": "Five RCTs were included in this systematic review and meta-analysis. Meta-analysis of four studies (n = 393) showed substantial heterogeneity (I 2 = 97%) for HRQoL, with one study contributing an extreme effect. Sensitivity analysis excluding this influential study yielded a more conservative pooled estimate (SMD = 0.87, 95% CI: 0.47-1.26, I 2 = 65%), indicating a moderate-to-large improvement in HRQoL."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-28",
     "pmid": "43244048",
     "title": "Aerobic Exercise Improves Executive Function After Traumatic Brain Injury via Changes to the Functional Connectivity of the Anterior Cingulate Cortex",
