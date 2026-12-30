@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-30",
+    "pmid": "43254470",
+    "title": "Do postural yoga interventions improve emotional well-being among individuals with mental health symptoms? A systematic review",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Applied psychology. Health and well-being",
+    "year": "2027",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254470/",
+    "summary": {
+      "en": "Yoga is increasingly used as an intervention to address a range of mental health symptoms. Less is known about yoga's potential for promoting positive states, such as emotional well-being, especially among individuals with mental health symptoms. This systematic review aimed to examine the effects of yoga on emotional well-being in individuals with mental health symptoms."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-30",
+    "pmid": "43253137",
+    "title": "Combining Balance Training and Pain Management to Target Pain Perception and Activity Avoidance for Fall Prevention in Community-Dwelling Older Adults With Pain: A Randomized Controlled Trial",
+    "study_type": "Randomized trial",
+    "topic": "Geriatric",
+    "journal": "European journal of pain (London, England)",
+    "year": "2027",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253137/",
+    "summary": {
+      "en": "Compared with the control group, the intervention group experienced a 58% reduction in falls (rate ratio = 0.42; 95% confidence interval: 0.23-0.76, p = 0.005). Significant time-by-group interactions were observed for pain intensity, pain catastrophizing, sit-to-stand test, reactive balance, and daily step counts, all of which favoured the intervention group. CONCLUSIONS: Balance training combined with pain management reduced falls and improved pain, physical function, and physical activity in community-dwelling older adults with pain."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-30",
+    "pmid": "43252314",
+    "title": "Effect of isokinetic exercise of the contralateral limb in patients with unilateral painful knee osteoarthritis: a randomized controlled trial",
+    "study_type": "Randomized trial",
+    "topic": "Orthopaedic",
+    "journal": "Turkish journal of medical sciences",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252314/",
+    "summary": {
+      "en": "Total index scores improved in both groups, although the adjusted between-group difference was not significant (-2.31 points; 95% confidence interval [CI], -8.17 to 3.56; p = 0.428). Timed Up and Go improved more in the intervention group (adjusted difference, -1.20 s; 95% CI, -1.80 to -0.60; p < 0.001) and the difference remained significant after false-discovery-rate adjustment. No significant between-group differences were observed for pain, strength, quadriceps thickness, range of motion, or quality of life."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-29",
     "pmid": "43249855",
     "title": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials",
