@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-31",
+    "pmid": "43257833",
+    "title": "Completeness of reporting in exercise interventions for osteoporosis: A systematic review using TIDieR, CERT, and SAGER guidelines",
+    "study_type": "Systematic review",
+    "topic": "Geriatric",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257833/",
+    "summary": {
+      "en": "Fifty-eight RCTs were included. Good TIDieR reporting increased from 16% before 2014 to 51% in 2014 or later, while good CERT reporting increased from 0% before 2016 to 23% in 2016 or later. TIDieR reporting was strongest for intervention name, rationale, and dosage, but weakest for modifications, materials, and provider characteristics."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-31",
+    "pmid": "43257298",
+    "title": "Nursing Rehabilitation Of Cholecystolithiasis Combined with Common Bile Duct Calculi After Surgery: A Systematic Review And Meta-Analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Pain",
+    "journal": "Journal of visualized experiments : JoVE",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257298/",
+    "summary": {
+      "en": "Nursing rehabilitation based on prehabilitation and ERAS principles may improve recovery after surgery for cholecystolithiasis combined with common bile duct calculi. However, existing evidence remains fragmented, and the effectiveness of structured perioperative nursing rehabilitation in this patient population has not been comprehensively synthesized. Therefore, this systematic review and meta-analysis aimed to evaluate its effects on postoperative recovery and patient-centered outcomes."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2026-12-31",
+    "pmid": "43256210",
+    "title": "Bilateral suspension training shifts upper limb muscle activation toward healthy pattern in stroke: An exploratory randomized within-subject study of immediate evidence from electromyography",
+    "study_type": "Randomized trial",
+    "topic": "Neurological",
+    "journal": "Frontiers in neurology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256210/",
+    "summary": {
+      "en": "UNLABELLED: Upper limb motor dysfunction caused by abnormal synergistic movement patterns significantly impair quality of life in stroke survivors. While suspension training and bilateral training are established rehabilitation strategies, the immediate neurophysiological effects of combining these approaches remain unclear. This study investigated the immediate effects of bilateral exercise training and suspension training on upper limb muscle activation patterns in patients with post-stroke hemiplegia."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-30",
     "pmid": "43254470",
     "title": "Do postural yoga interventions improve emotional well-being among individuals with mental health symptoms? A systematic review",
