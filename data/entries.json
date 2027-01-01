@@ -1,5 +1,47 @@
 [
   {
+    "date": "2027-01-01",
+    "pmid": "43262551",
+    "title": "Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis",
+    "study_type": "Meta-analysis",
+    "topic": "Orthopaedic",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262551/",
+    "summary": {
+      "en": "Twelve trials reporting 553 participants were included. Tai Chi was associated with statistically significant improvements in Cumberland Ankle Instability Tool scores (mean difference 5.64, 95% confidence interval 2.21 to 9.08), dynamic balance (Hedges' g 0.78, 95% confidence interval 0.49 to 1.07), and proprioception (Hedges' g 0.34, 95% confidence interval 0.12 to 0.57). Pooled effects were not statistically significant for static balance (Hedges' g 0.15, 95% confidence interval -0.35 to 0.65) or muscle strength (Hedges' g 0.17, 95% confidence interval -0.21 to 0.55)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2027-01-01",
+    "pmid": "43262511",
+    "title": "Comparative effects of exercise training modalities on jump performance in basketball players: A systematic review and network meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Sports",
+    "journal": "PloS one",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262511/",
+    "summary": {
+      "en": "Comparative effects of training modalities on jump performance in basketball players remain uncertain. This systematic review and network meta-analysis compared six training modalities across three jump outcomes. PubMed, Web of Science, Embase, the Cochrane Library, and SPORTDiscus were searched through August 10, 2026 for randomized controlled trials of interventions lasting ≥4 weeks."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2027-01-01",
+    "pmid": "43260267",
+    "title": "The effects of Tai Chi on cognitive function in patients with mild cognitive impairment: an umbrella review",
+    "study_type": "Systematic review",
+    "topic": "General",
+    "journal": "Frontiers in public health",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260267/",
+    "summary": {
+      "en": "Thirteen SRs were included. AMSTAR-2 rated 12 SRs as critically low and 1 as low in methodological quality; PRISMA identified underreporting in protocol registration, search strategy, and bias assessment; GRADE showed mostly low or very low evidence quality. As secondary findings, the majority of SRs reported benefits of Tai Chi on global cognition, memory, and executive function, whereas findings for attention, language, and visuospatial function were inconsistent."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2026-12-31",
     "pmid": "43257833",
     "title": "Completeness of reporting in exercise interventions for osteoporosis: A systematic review using TIDieR, CERT, and SAGER guidelines",
