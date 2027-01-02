@@ -1,5 +1,47 @@
 [
   {
+    "date": "2027-01-02",
+    "pmid": "43264326",
+    "title": "Evaluating the efficacy of digital occupational therapy in post-rehabilitation: a systematic review and meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Neurological",
+    "journal": "Frontiers in psychology",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264326/",
+    "summary": {
+      "en": "14 randomized controlled trials (RCTs) were included. Meta-analyses indicated that digital OT significantly enhanced Fugl Meyer Assessment (FMA) scores (95%CI = 3.35-6.61; MD = 4.98; p < 0.00001), Montreal Cognitive Assessment (MoCA) scores (95%CI = 1.37-2.29; MD = 1.83; p < 0.00001), Modified Barthel Index (MBI) scores (95%CI = 5.94-13.24; MD = 9.59; p < 0.00001), Mini-Mental State Examination (MMSE) scores (95%CI = 1.15-4.17; MD = 2.66; p = 0.0005), National Institutes of Health Stroke Scale (NIHSS) scores (95%CI = -5.13--0.83; MD = -2.98; p = 0.007), Activities of Daily Living (ADL) scores (95%CI = 6.85-11.77; MD = 9.31; p < 0.00001), Self-Rating Depression Scale (SDS) scores (95%CI = -14.62-2.94; MD = -5.84; p = 0.19), and Self-Rating Anxiety Scale (SAS) scores (95%CI = -9.27--4.13; MD = -6.70; p < 0.00001). CONCLUSION: Digital OT was associated with greater improvements across multiple domains compared with conventional or non-digital rehabilitation, including motor function, cognition, ADL performance, and anxiety."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2027-01-02",
+    "pmid": "43264307",
+    "title": "Technology-supported exercise rehabilitation for pediatric and adolescent scoliosis: a systematic review and Bayesian meta-analysis",
+    "study_type": "Systematic review",
+    "topic": "Paediatric",
+    "journal": "Frontiers in pediatrics",
+    "year": "2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264307/",
+    "summary": {
+      "en": "Eight studies published between 2021 and 2026 were included. A total of 442 children and adolescents entered allocation or intervention, and 418 completed follow-up or were included in the final analyses. Bayesian meta-analysis showed no definitive pooled effect on the Cobb angle [standardized mean difference (SMD) = -0.44, 95% credible interval (CrI): -1.04 to 0.19], ATR (SMD = -0.26, 95% CrI: -1.08 to 0.57), or quality of life (SMD = 0.01, 95% CrI: -0.48 to 0.59)."
+    },
+    "takeaway": {}
+  },
+  {
+    "date": "2027-01-02",
+    "pmid": "43263954",
+    "title": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials",
+    "study_type": "Meta-analysis",
+    "topic": "Sports",
+    "journal": "The Journal of orthopaedic and sports physical therapy",
+    "year": "2027",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263954/",
+    "summary": {
+      "en": "Compared with no intervention/usual care, the evidence was very uncertain about the effects of resistance training on pain and disability. Effect estimates suggested that resistance training may have a medium to large effect on pain (-1.33 [-1.90 to -0.76]) and a large effect on disability (-1.75 [-2.47 to -1.04]) at 3 months. Compared with passive or active interventions, the evidence was very uncertain about the effects of resistance training on pain and disability."
+    },
+    "takeaway": {}
+  },
+  {
     "date": "2027-01-01",
     "pmid": "43262551",
     "title": "Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis",
